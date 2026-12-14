@@ -1,3 +1,3 @@
 (https://www.google.com/
 https://www.google.com/
-atsu.moe/login
+https://www.atsu.moe/login
